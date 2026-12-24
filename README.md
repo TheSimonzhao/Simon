@@ -20,4 +20,4 @@
 
 ## 怎么往这里加东西
 
-每个产品放 `products/` 下的独立文件夹，照 `products/_产品模板/README.md` 填写即可。
+每个产品放 `products/` 下的独立文件夹，照 `products/_template/README.md` 填写即可。
